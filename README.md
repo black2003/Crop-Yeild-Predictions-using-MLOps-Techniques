@@ -1,3 +1,2 @@
 # Crop Yield Prediction
-
-Making changes to push to github to call the github action #4
+Predicting the crop yeild according to the parameters
